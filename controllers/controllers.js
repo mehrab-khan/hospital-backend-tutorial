@@ -23,7 +23,7 @@ const createNewPatient = async (req, res) => {
             await newData.save()
             console.log("New Patient Data Created")
         }
-        res.status(200).json(newData)
+        res.status(201).json(newData)
     }
     catch (err) {
         console.log(err)
